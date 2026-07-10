@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Abrir ubicación</title>
+
+<script>
+window.onload = function() {
+
+    const googleMaps = "https://maps.app.goo.gl/8gRqEYh7a1u8yGKX7";
+    const appleMaps = "https://maps.apple/p/bT5E4UjWUhffsz";
+
+    const ua = navigator.userAgent || navigator.vendor || window.opera;
+
+    if (/iPad|iPhone|iPod/.test(ua) && !window.MSStream) {
+        window.location.href = appleMaps;
+    } else {
+        window.location.href = googleMaps;
+    }
+};
+</script>
+
+<style>
+body{
+    font-family:Arial,sans-serif;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    margin:0;
+    text-align:center;
+    background:#f5f5f5;
+}
+</style>
+
+</head>
+<body>
+Redireccionando al mapa...
+</body>
+</html>
